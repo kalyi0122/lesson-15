@@ -109,8 +109,10 @@
 }
 .model{
     
-padding: 5px 10px;
-    border: 2px solid red;
+padding: 15px 20px;
+    border-radius: 10px;
+
+    background-color: rgb(61, 61, 161);
     display: flex;
     flex-direction: column;
 
@@ -124,6 +126,23 @@ padding: 5px 10px;
 .model_btn{
     display: flex;
     justify-content: space-evenly;
-
-
+    gap: 80px;
+}
+.model_btn button{
+    padding: 15px 15px;
+    border-radius: 15px;
+    font-size: 17px;
+    border: none;
+}
+.left{
+    background-color: rgb(6, 99, 6);
+    color: white;
+}
+.rigth{
+    background-color: rgb(110, 0, 0);
+    color: white;
+}
+.model input{
+    padding: 15px 15px;
+    border-radius: 15px;
 }
