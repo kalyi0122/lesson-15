@@ -29,7 +29,7 @@
     border-radius: 10px;
 }
 
-.card:hover{
+.card:hover {
     transform: scale(1.1);
 }
 
@@ -38,16 +38,20 @@
     justify-content: space-between;
 
 }
-.menu{
+
+.menu {
     display: flex;
     justify-content: space-around;
     background-color: black;
     padding: 50px 0;
+    position: relative;
+    z-index: 1;
 }
-.menu a{
+
+.menu a {
     text-decoration: none;
     color: white;
-    
+
 }
 
 
@@ -55,36 +59,71 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
- 
+
 
 }
 
 
 
-.card-btns{
-        gap: 50px;
-        box-shadow: none;
-    }
-    .update{
-        border-radius: 8px;
-        border: 1px solid white;
-        color: white;
-        background-color: green;
-        width: 80px;
-        height: 30px;
-    }
+.card-btns {
+    gap: 50px;
+    box-shadow: none;
+}
 
-    .delete{
-        border-radius: 8px;
-        border: 1px solid white;
-        color: white;
-        background-color: red;
-        width: 80px;
-        height: 30px;
-    }
-    .card-text{
-      display: flex;
-        justify-content: space-between;
-     
-     
-    }  
+.update {
+    border-radius: 8px;
+    border: 1px solid white;
+    color: white;
+    background-color: green;
+    width: 80px;
+    height: 30px;
+}
+
+.delete {
+    border-radius: 8px;
+    border: 1px solid white;
+    color: white;
+    background-color: red;
+    width: 80px;
+    height: 30px;
+}
+
+.card-text {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.block{
+    /* margin: 0px auto; */
+    width: 400px;
+    height: 200px;
+    display: none;  
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #0000007d;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+.model{
+    
+padding: 5px 10px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+
+}
+.model input{
+    margin: 10px 0;
+    width: 340px;
+    height: 20px;
+    padding: 10px 10px;
+}
+.model_btn{
+    display: flex;
+    justify-content: space-evenly;
+
+
+}

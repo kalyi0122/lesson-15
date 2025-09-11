@@ -13,7 +13,7 @@ let API = "https://65ab6a1efcd1c9dcffc659a4.mockapi.io/api/v1/list"
 
 async function createProduct() {
     const payload = {
-        title: input1.value,
+        title:input1.value,
         price:input2.value,
         image:input3.value,
     }
@@ -25,12 +25,17 @@ async function createProduct() {
             },
             body: JSON.stringify(payload)
         })
-
-        console.log(res);
+        const data = await res.json()
+        if (res.status == 201) {
+            input1.value = ""
+             input2.value = ""
+              input3.value = ""
+        }
+        console.log(data);
     }catch (error){
         console.log(error);
 }
 } 
 
-
 sendBtn.onclick = createProduct
+
